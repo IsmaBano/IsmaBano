@@ -1,5 +1,7 @@
 # 💫 About Me:
-Hi I 'm Isma Bano.<br>🎓 Final-year Computer Science Engineering student at HBTU (Batch ’26)<br><br>💻 Software Development Engineering Intern at Samsung R&D.<br><br>🚀 I enjoy building full‑stack applications and exploring AI/ML projects<br><br>📚 Strong in Data Structures & Algorithms and Machine Learning.
+Hi I 'm Isma Bano.<br>Software Engineering Intern at **Samsung R&D** | **B.Tech CSE** @ **HBTU Kanpur** (CGPA **9.3/10**)<br>
+Passionate about building scalable full-stack applications, AI-powered products, and robust backend systems. Strong problem-solving mindset with a solid foundation in **Data Structures & Algorithms**, always exploring new technologies and building impactful software.
+
 
 
 ## 🌐 Socials:
