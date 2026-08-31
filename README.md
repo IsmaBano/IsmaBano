@@ -1,5 +1,5 @@
 # 💫 About Me:
-👋 Hi I 'm Isma Bano.<br>Software Engineering Intern at **Samsung R&D** | **B.Tech CSE** @ **HBTU Kanpur** (CGPA **9.3/10**)<br>
+👋 Hi I 'm Isma Bano.<br>Former Software Engineering Intern at **Samsung R&D** | **B.Tech CSE** @ **HBTU Kanpur** (CGPA **9.3/10**)<br>
 Passionate about building scalable full-stack applications, AI-powered products, and robust backend systems. Strong problem-solving mindset with a solid foundation in **Data Structures & Algorithms**, always exploring new technologies and building impactful software.
 
 
